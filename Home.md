@@ -2,9 +2,11 @@
 
 ![Shield](http://www.enhancedradio.com/hamshield.png)
 
-HardwareDesign Overview of the HAMShield design
+Overview of the HAMShield design
 
-HAMShieldSpecs HAMShield specifications
+HAMShield specifications
 
-HAMShieldLibrary Library overview
+Library overview
+
+HAMShield Best practices guide
 
