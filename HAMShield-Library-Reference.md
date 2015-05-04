@@ -1,4 +1,6 @@
-Advanced Users: Inside the Arduino library, you will find many methods that are not mentioned within this document. This is because higher level functions utilize several of these lower level functions in order to make the hardware easier to use. While they may look tempting, there are no secret features to unlock. It is best not to play with any of these functions, as they could cause the radio to stop functioning, or worse, cause interference or undesirable results.
+_Advanced Users: Inside the Arduino library, you will find many methods that are not mentioned within this document. This is because higher level functions utilize several of these lower level functions in order to make the hardware easier to use. While they may look tempting, there are no secret features to unlock. It is best not to play with any of these functions, as they could cause the radio to stop functioning, or worse, cause interference and undesirable results._
+
+---
 
 In our method examples, we will be using the object 'radio'. You do not need to worry about what this all means, but just make sure you are using ***HAMShield radio;*** at the top of your sketch.
 
@@ -265,12 +267,4 @@ Disable all sub audio tone detection and generation.
         void toneWaitU(uint16_t freq, long timer);
         bool parityCalc(int code);
 
-    private:
-        uint8_t devAddr;
-        uint16_t radio_i2c_buf[4];
-        int pwr_control_pin;
-        uint32_t radio_frequency;
-        uint32_t FRS[];
-        uint32_t GMRS[];
-        uint32_t MURS[];
-        uint32_t WX[];
+   
