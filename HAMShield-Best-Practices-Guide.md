@@ -22,7 +22,7 @@ While most applications will likely follow the FCC rule 97.221, it is important 
 
 Still, even with this very open authorization, there are a lot of things you can do to make your HAMShield sketch play well with other users within the band.
 
-### Always listen before you transmit - .waitForChannel()
+#### Always listen before you transmit - .waitForChannel()
 
 Nice amateur radio operators do this automatically. Nicer amateur radio operators even allow a few seconds of dead air to permit someone to break into the transmission in case of emergency. But unless you tell the HAMShield to do so, it will not. Fortunately, this is easy to do.
 
@@ -40,9 +40,9 @@ Sometimes you may want this to be more specific. Take a look at the following ex
 
 In this example, we use the optional arguments channel timeout and breaker timeout. This will wait up to 30 seconds for a channel to open up and wait an additional 2 seconds for no channel activity. If both of these conditions are satisfied, the function returns True and the if-block between the braces {} executes.
 
-### Pay close attention to your area's band plan and frequency allocations
+#### Pay close attention to your area's band plan and frequency allocations
 
-Every jurisdiction in the world has different frequency allocations. Every locality within that jurisdiction may have a different band plan for using those frequencies. Take care in knowing both of these. While the HAMShield library prevents accidental transmission outside of USA amateur radio bands, this may still not be applicable in your specific location.
+Being able to set any frequency with one line of code comes with great power and great responsibility. Every jurisdiction in the world has different frequency allocations. Every locality within that jurisdiction may have a different band plan for using those frequencies. Take care in knowing both of these. While the HAMShield library prevents accidental transmission outside of USA amateur radio bands, this may still not be applicable in your specific location.
 
 Even though you are authorized to use the HAMShield on a certain frequency, it does not mean that you should. Repeaters may be assigned to non-standard frequencies, certain amateur TV allocations may exist in your area, as well as other special services. Be sure to look at your location's band plan for more information. 
 
@@ -54,7 +54,7 @@ It is very easy to be caught up in the next killer new application for amateur r
 
 .morseOut(char array) lets us send morse code during our transmissions for very easy identification. You can also change the HAMSHIELD_MORSE_DOT value in HAMShield.h to adjust speed to make this more convenient. The lower the value, the faster the words per minute.
 
-### Set your intervals wisely
+#### Set your intervals wisely
 
 If you plan on setting up a morse code beacon for others to detect VHF or UHF ducting events, great! But you may also want to research the appropriate interval times for this type of application. Also, be sure to connect your interval times with .waitForChannel() calls to create the most well behaved beacon in the amateur space!
 
