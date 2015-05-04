@@ -54,6 +54,10 @@ It is very easy to be caught up in the next killer new application for amateur r
 
 .morseOut(char array) lets us send morse code during our transmissions for very easy identification. You can also change the HAMSHIELD_MORSE_DOT value in HAMShield.h to adjust speed to make this more convenient. The lower the value, the faster the words per minute.
 
+For example:
+
+> radio.morseOut("MY CALLSIGN IS ZZ6EXAMPL.");
+
 #### Set your intervals wisely
 
 If you plan on setting up a morse code beacon for others to detect VHF or UHF ducting events, great! But you may also want to research the appropriate interval times for this type of application. Also, be sure to connect your interval times with .waitForChannel() calls to create the most well behaved beacon in the amateur space!
