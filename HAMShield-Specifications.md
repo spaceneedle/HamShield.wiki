@@ -31,4 +31,15 @@
 * **Tone Detection:** DTMF and programmable in band dual tone
 
 * **Tone Generation:** DTMF and programmable in band dual tone, programmable in band single tone
-  
+
+## Library Specifications
+
+* Frequency selection
+* Functions for all hardware configuration settings above
+* Received signal strength indicator (RSSI)
+* Transmit and Receive control
+* Frequency and Channel Scanner
+* Whitespace finder
+* Channel busy wait 
+* Morse code support
+* Basic support for SSTV
