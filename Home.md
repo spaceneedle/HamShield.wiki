@@ -8,5 +8,5 @@ HAMShield specifications
 
 Library overview
 
-[[HAMShield Best Practices Guide|HAMShieldBestPractices]]
+[[HAMShield Best Practices Guide|HAMShield Best Practices Guide]]
 
