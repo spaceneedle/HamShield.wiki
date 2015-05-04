@@ -10,3 +10,5 @@
 
 [[HAMShield Best Practices Guide|HAMShield Best Practices Guide]]
 
+[[HAMShield: Advanced Hacks and Tricks|HAMShield: Advanced Hacks and Tricks]]
+
