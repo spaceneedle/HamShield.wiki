@@ -6,8 +6,8 @@ To get started, you will need to include the libraries and create a radio. You c
 
 > /* My Awesome New HAM Radio Idea */
 > 
-> #include <HAMShield.h>
-> #include <Wire.h>
+> \#include <HAMShield.h>
+> \#include <Wire.h>
 >
 > HAMShield radio;
 
