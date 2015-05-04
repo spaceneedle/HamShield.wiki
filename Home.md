@@ -6,7 +6,9 @@
 
 [[HAMShield Specifications|HAMShield Specifications]]
 
-[[HAMShield Library Overview|HAMShield Library Overview]]
+[[HAMShield Library Reference|HAMShield Library Reference]]
+
+[[HAMShield Quick Start Guide|HAMShield Quick Start Guide]]
 
 [[HAMShield Best Practices Guide|HAMShield Best Practices Guide]]
 
