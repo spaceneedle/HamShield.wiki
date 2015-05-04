@@ -24,15 +24,19 @@ This performs some basic initialization steps on the HAMShield. It performs requ
 
 #### radio.testConnection()
 
-Tests the connection to the radio, waiting if needed. It returns when the radio is detected..
+Tests the connection to the radio, waiting if needed. It returns when the radio is detected.
 
 #### radio.frequency(frequency in KHz)
 
-Sets the radio frequency, measured in KHz. Our method stores this in a unsigned 32bit int (uint32_t).
+Sets the radio frequency, measured in KHz. Our method stores this in a unsigned 32bit int (uint32_t). Valid values are: 
+
+* 134000 - 174000
+* 200000 - 260000
+* 400000 - 520000
 
 #### radio.getFrequency()
 
-Gets the current tuned frequency, returns an unsigned 32bit int (uint32_t)
+Gets the current tuned frequency, returns an unsigned 32bit int (uint32_t) which represents the frequency in KHz. 
 
 #### radio.setChanMode(channel width)
 
