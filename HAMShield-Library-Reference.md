@@ -51,7 +51,7 @@ Returns the current channel mode as a uint16_t.
 
 #### radio.setModeTransmit();
 
-Turns on the transmitter, as long as it is within a United States HAM radio band. See .dangerousMode() to override. 
+Turns on the transmitter, as long as it is within a United States HAM radio band. See .dangerMode() to override. 
 
 #### radio.setModeReceive();
 
